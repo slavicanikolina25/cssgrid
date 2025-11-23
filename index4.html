@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+grid-template-rows: repeat(5, 1fr);
+grid-column-gap: 10px;
+grid-row-gap: 10px;
+}
+.column{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 10px;
+    color: white;
+    background-color: gray;
+}
+.div1 {
+     grid-area: 1 / 1 / 2 / 3; 
+     background-color: black;
+     color: white;
+    }
+
+.div2 {
+     grid-area: 1 / 3 / 2 / 5;
+     background-color: black;
+     color: white;
+     }
+.div3 { 
+    grid-area: 2 / 1 / 4 / 3;
+    background-color: black;
+    color: white;
+ }
+.div4 { 
+    grid-area: 2 / 3 / 4 / 5;
+    background-color: black;
+    color: white;
+ }
+    </style>
+</head>
+<body>
+    <div class="parent">
+<div class="div1">A </div>
+<div class="div2">B </div>
+<div class="div3">C </div>
+<div class="div4">
+        <div class="column">E</div>
+        <div class="column">F</div>
+        <div class="column">D</div>
+    </div>
+    </div>
+
+</body>
+</html>

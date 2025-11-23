@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   .grid-container {
+  display: grid;
+  grid-template-columns: 200px 1fr;  
+  grid-template-rows: auto auto auto auto;
+  gap: 10px;
+  width: 500px;
+}
+ .header {
+ grid-column: 1 / 4;
+ background-color: gray;
+ padding: 20px;
+ font-size: 20px;
+ color: white;
+  }
+
+.sidebar1 {
+    background-color: gray;
+    color: darkgray;
+    padding: 30px;
+    color: white;
+
+}
+.content {
+    background-color:black;
+    color: rgb(45, 38, 38);
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+.sidebar2{
+    background-color: gray;
+    grid-column: 1 / 4;
+    padding: 30px;
+    font-size: 20px;
+    color: white;
+}
+.footer{
+    background-color:black;
+    color: rgb(45, 38, 38);
+    padding: 30px;
+    text-align: center;
+    color: white;
+    grid-column: 1 / 4;
+}
+
+</style>
+<body>
+    <h3>PRIMJER 3</h3>
+    <div class="grid-container">
+  <header class="header">Header</header>
+
+  <sidebar class="sidebar1">Sidebar</sidebar>
+  <main class="content">
+    Content <br>
+    More content than we had before so this column is now quite Tall.
+  </main>
+
+  <sidebar class="sidebar2">Sidebar 2</sidebar>
+
+  <footer class="footer">Footer</footer>
+</div>
+
+</body>
+</html>
